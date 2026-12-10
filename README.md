@@ -3,7 +3,7 @@
 Ninety-two days of measured generation from a 38 kWp rooftop photovoltaic
 array (180 m² of modules), June–August 2026, with the question every building
 in Lebanon asks: how much of the generator bill can the roof replace, and what
-did the July dust storm cost us?
+did the July dust storm cost us? Hey
 
 ## Contents
 
